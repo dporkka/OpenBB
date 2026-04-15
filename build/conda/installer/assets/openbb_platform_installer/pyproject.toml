@@ -16,7 +16,7 @@ openbb-update = "openbb_platform_installer.update:main"
 
 [tool.poetry.dependencies]
 python = ">=3.9,<3.13"
-poetry = "^1.8"
+poetry = ">=1.8,<3.0"
 setuptools = "*"
 openbb-core = "^1"
 openbb-platform-api = "^1"
